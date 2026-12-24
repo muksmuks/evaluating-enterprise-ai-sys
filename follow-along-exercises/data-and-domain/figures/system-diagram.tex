@@ -1,0 +1,129 @@
+% System diagram for the example benchmark: how the company's people and
+% workflows leave behind the artifacts that the questions are built from.
+% Build: lualatex system-diagram.tex  (then pdftocairo for PNG and SVG)
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{IBM Plex Sans}
+\usetikzlibrary{positioning,fit,arrows.meta,backgrounds,calc}
+
+\definecolor{accent}{HTML}{3E6589}
+\definecolor{boxbg}{HTML}{F5F0E3}
+\definecolor{amber}{HTML}{D9A44A}
+\definecolor{calm}{HTML}{EAF4EC}
+\definecolor{warn}{HTML}{B3372B}
+\definecolor{ink}{HTML}{2B2B2B}
+\definecolor{soft}{HTML}{8A8A8A}
+
+\begin{document}\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[
+  font={\fontsize{7}{8.4}\selectfont\hyphenpenalty=10000\exhyphenpenalty=10000}, text=ink,
+  >={Stealth[length=5pt]},
+  item/.style={draw=#1, fill=white, rounded corners=2pt, line width=0.6pt,
+               minimum width=2.75cm, minimum height=0.78cm, align=center,
+               text width=2.6cm, inner sep=2pt},
+  item/.default=accent,
+  head/.style={font=\fontsize{8}{9.6}\selectfont\bfseries, text=accent, align=center},
+  group/.style={draw=#1, fill=#1!6, rounded corners=4pt, line width=0.8pt, inner sep=5pt},
+  group/.default=accent,
+  flow/.style={->, line width=1.1pt, draw=accent},
+  wstep/.style={draw=accent, fill=white, rounded corners=2pt, line width=0.6pt,
+               text width=2.45cm, minimum height=1.45cm, align=center, inner sep=2.5pt},
+  ask/.style={draw=amber, fill=amber!12, rounded corners=2pt, line width=0.5pt,
+              text width=2.45cm, minimum height=0.95cm, align=center, inner sep=2pt, font=\fontsize{6.5}{7.8}\selectfont\itshape},
+  note/.style={font=\fontsize{6.3}{7.6}\selectfont, text=soft, align=center},
+]
+
+% ------------------------------------------------------------------ column 1: people
+\node[head] (h1) at (0,0) {Kestrelmark};
+\node[item, below=0.28cm of h1] (r1) {Product managers};
+\node[item, below=0.14cm of r1] (r2) {Engineering managers};
+\node[item, below=0.14cm of r2] (r3) {Engineers};
+\node[item, below=0.14cm of r3] (r4) {Support engineers};
+\node[item, below=0.14cm of r4] (r5) {Sales and\\customer success};
+\begin{scope}[on background layer]
+  \node[group, fit=(h1)(r1)(r5)] (g1) {};
+\end{scope}
+\node[item=soft, dashed, below=0.42cm of g1.south, anchor=north] (cust) {Customers\\\textcolor{soft}{(outside the company)}};
+\draw[<->, soft, line width=0.6pt, dashed] (cust.north) -- (g1.south);
+
+% ------------------------------------------------------------------ column 2: workflows
+\node[head] (h2) at (4.15,0) {Workflows};
+\node[item, below=0.28cm of h2] (w1) {\textbf{Product planning}\\product syncs, decisions};
+\node[item, below=0.14cm of w1] (w2) {\textbf{Support escalation}\\tickets, workarounds};
+\node[item, below=0.14cm of w2] (w3) {\textbf{Code review}\\fixes and features};
+\node[item, below=0.14cm of w3] (w4) {\textbf{Releases}\\guides, release notes};
+\node[item, below=0.14cm of w4] (w5) {\textbf{Customer reviews}\\requests, expansions};
+\begin{scope}[on background layer]
+  \node[group, fit=(h2)(w1)(w5)] (g2) {};
+\end{scope}
+
+% ------------------------------------------------------------------ column 3: artifacts
+\node[head] (h3) at (8.3,0) {Artifacts left behind};
+\node[item, below=0.28cm of h3] (a1) {\textbf{Documents}\\guides, release notes,\\designs, policies};
+\node[item, below=0.14cm of a1] (a2) {\textbf{Meeting transcripts}};
+\node[item, below=0.14cm of a2] (a3) {\textbf{Chat threads}\\seven channels};
+\node[item, below=0.14cm of a3] (a4) {\textbf{Pull requests}\\four repositories};
+\node[item, below=0.14cm of a4] (a5) {\textbf{Tables}\\staff, customers, tickets, deals};
+\begin{scope}[on background layer]
+  \node[group, fit=(h3)(a1)(a5)] (g3) {};
+\end{scope}
+
+% ------------------------------------------------------------------ column 4: questions
+\node[head] (h4) at (12.45,0) {Questions};
+\node[item=accent, below=0.28cm of h4, minimum height=1.62cm] (q1)
+  {\textbf{Answerable}\\[1pt] content \textperiodcentered{} people\\customer \textperiodcentered{} artifact};
+\node[item=warn, below=0.14cm of q1, minimum height=1.62cm] (q2)
+  {\textbf{\textcolor{warn}{Unanswerable}}\\[1pt] missing entity\\unrecorded detail\\false premise\\missing version};
+\node[item=amber, fill=amber!12, below=0.14cm of q2, minimum height=1.25cm] (q3)
+  {\textbf{Ground truth}\\answer + evidence ids\\for every question};
+\begin{scope}[on background layer]
+  \node[group, fit=(h4)(q1)(q3)] (g4) {};
+\end{scope}
+
+% ------------------------------------------------------------------ column-to-column flow
+\draw[flow] (g1.east |- r3) -- node[note, above, text width=0.9cm] {work\\through} (g2.west |- r3);
+\draw[flow] (g2.east |- r3) -- node[note, above, text width=0.9cm] {leave\\behind} (g3.west |- r3);
+\draw[flow] (g3.east |- r3) -- node[note, above, text width=0.9cm] {ground} (g4.west |- r3);
+
+% ------------------------------------------------------------------ worked example
+\coordinate (exTop) at ($(cust.south)+(0,-0.55)$);
+\node[head, anchor=north west] (hx) at (exTop -| g1.west) {Example workflow: a support escalation};
+
+\node[wstep, below=0.25cm of hx.south west, anchor=north west] (s1)
+  {\textbf{1}\enspace A customer reports that a dashboard tile fails};
+\node[wstep, right=0.55cm of s1] (s2) {\textbf{2}\enspace A support engineer logs the ticket and its severity};
+\node[wstep, right=0.55cm of s2] (s3) {\textbf{3}\enspace In chat, engineers confirm the bug and share a workaround};
+\node[wstep, right=0.55cm of s3] (s4) {\textbf{4}\enspace An engineer opens a pull request; a colleague reviews it};
+\node[wstep, right=0.55cm of s4] (s5) {\textbf{5}\enspace The next release notes list the fix};
+\foreach \a/\b in {s1/s2, s2/s3, s3/s4, s4/s5} \draw[flow, line width=0.8pt] (\a) -- (\b);
+
+\node[note, below=0.06cm of s2] (t2) {support ticket};
+\node[note, below=0.06cm of s3] (t3) {chat thread};
+\node[note, below=0.06cm of s4] (t4) {pull request};
+\node[note, below=0.06cm of s5] (t5) {document};
+\node[note, below=0.06cm of s1] (t1) {customer record};
+
+\node[ask, below=0.42cm of t1] (k1) {Which plan is that customer on?};
+\node[ask, below=0.42cm of t2] (k2) {Which ticket tracks the issue?};
+\node[ask, below=0.42cm of t3] (k3) {Which customer reported it? What was the workaround?};
+\node[ask, below=0.42cm of t4] (k4) {Who reviewed the fix? Who manages its author?};
+\node[ask, below=0.42cm of t5] (k5) {Which release fixed it?};
+\foreach \t/\k in {t1/k1, t2/k2, t3/k3, t4/k4, t5/k5} \draw[->, amber, line width=0.6pt] (\t) -- (\k);
+
+\begin{scope}[on background layer]
+  \node[group=amber, fill=boxbg, fit=(hx)(s1)(s5)(k1)(k5)] (gx) {};
+\end{scope}
+\node[note, anchor=north east, align=right] at ($(gx.south east)+(0,-0.08)$)
+  {Questions that join steps (for example ``Who manages the author of the fix?'') need several sources.};
+% Optional crop to one half: build with \def\diagrampart{overview} or {example}.
+\def\partoverview{overview}\def\partexample{example}
+\ifx\diagrampart\partoverview
+  \pgfresetboundingbox
+  \path[use as bounding box] ($(g1.north west)+(-0.12,0.12)$) rectangle ($(g4.east |- cust.south)+(0.12,-0.12)$);
+\fi
+\ifx\diagrampart\partexample
+  \pgfresetboundingbox
+  \path[use as bounding box] ($(gx.north west)+(-0.12,0.12)$) rectangle ($(gx.south east)+(0.12,-0.5)$);
+\fi
+\end{tikzpicture}
+\end{document}

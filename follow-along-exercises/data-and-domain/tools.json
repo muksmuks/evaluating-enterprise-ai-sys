@@ -1,0 +1,549 @@
+[
+ {
+  "name": "hr_sql",
+  "description": "Run one read-only SQL SELECT on the HR database. Schema:\nemployees(\n  employee_id TEXT PRIMARY KEY,   -- e.g. E019; evidence id is employee:E019\n  name TEXT, title TEXT, team TEXT, office TEXT,\n  manager_id TEXT,                -- employee_id of the manager; empty for the CEO\n  start_date TEXT,                -- ISO date\n  email TEXT)",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "sql": {
+     "type": "string",
+     "description": "A single SQLite SELECT statement"
+    }
+   },
+   "required": [
+    "sql"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "boxshare_search",
+  "description": "Semantic search over company documents (administration guides, release notes, design documents, policies). Returns the best-matching passages with their document ids.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "What you are looking for, in plain language"
+    },
+    "k": {
+     "type": "integer",
+     "description": "Number of passages (1-20)"
+    },
+    "type": {
+     "type": "string",
+     "description": "admin_guide | release_notes | design_doc | policy"
+    },
+    "product": {
+     "type": "string",
+     "description": "Product name"
+    },
+    "version": {
+     "type": "string",
+     "description": "Product version, e.g. 3.2"
+    },
+    "status": {
+     "type": "string",
+     "description": "current | superseded | approved | draft"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "boxshare_get",
+  "description": "Fetch a whole document by id, e.g. DOC-0042.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "doc_id": {
+     "type": "string",
+     "description": "Document id"
+    }
+   },
+   "required": [
+    "doc_id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "boxshare_list",
+  "description": "List documents matching metadata filters, without text.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "type": {
+     "type": "string"
+    },
+    "product": {
+     "type": "string"
+    },
+    "version": {
+     "type": "string"
+    },
+    "status": {
+     "type": "string"
+    },
+    "date_from": {
+     "type": "string",
+     "description": "ISO date"
+    },
+    "date_to": {
+     "type": "string",
+     "description": "ISO date"
+    },
+    "limit": {
+     "type": "integer"
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "meetings_search",
+  "description": "Semantic search over meeting transcripts (product syncs, customer reviews, incident reviews, pricing). Returns the best-matching passages with meeting ids.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "query": {
+     "type": "string",
+     "description": "What you are looking for"
+    },
+    "k": {
+     "type": "integer",
+     "description": "Number of passages (1-20)"
+    },
+    "type": {
+     "type": "string",
+     "description": "product_sync | customer_qbr | incident_review | pricing_review"
+    },
+    "product": {
+     "type": "string"
+    },
+    "customer": {
+     "type": "string"
+    },
+    "date_from": {
+     "type": "string",
+     "description": "ISO date"
+    },
+    "date_to": {
+     "type": "string",
+     "description": "ISO date"
+    }
+   },
+   "required": [
+    "query"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "meetings_get",
+  "description": "Fetch a whole meeting transcript by id, e.g. MTG-0007.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "meeting_id": {
+     "type": "string",
+     "description": "Meeting id"
+    }
+   },
+   "required": [
+    "meeting_id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "meetings_list",
+  "description": "List meetings matching metadata filters, without text.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "type": {
+     "type": "string"
+    },
+    "product": {
+     "type": "string"
+    },
+    "customer": {
+     "type": "string"
+    },
+    "date_from": {
+     "type": "string"
+    },
+    "date_to": {
+     "type": "string"
+    },
+    "limit": {
+     "type": "integer"
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "crm_list_customers",
+  "description": "List or find customers in the CRM.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "name": {
+     "type": "string",
+     "description": "Part of the customer name"
+    },
+    "plan": {
+     "type": "string",
+     "description": "Starter | Growth | Enterprise"
+    },
+    "industry": {
+     "type": "string"
+    },
+    "region": {
+     "type": "string"
+    },
+    "product": {
+     "type": "string",
+     "description": "Only customers using this product"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "offset": {
+     "type": "integer"
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "crm_get_customer",
+  "description": "Get one customer by id, e.g. C017.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "customer_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "customer_id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "crm_list_deals",
+  "description": "List deals, optionally filtered.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "customer_id": {
+     "type": "string"
+    },
+    "product": {
+     "type": "string"
+    },
+    "stage": {
+     "type": "string",
+     "description": "Prospecting | Proposal | Negotiation | Won | Lost"
+    },
+    "owner": {
+     "type": "string",
+     "description": "Account executive name"
+    },
+    "closed_from": {
+     "type": "string",
+     "description": "ISO date"
+    },
+    "closed_to": {
+     "type": "string",
+     "description": "ISO date"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "offset": {
+     "type": "integer"
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "crm_get_deal",
+  "description": "Get one deal by id, e.g. D-0042.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "deal_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "deal_id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "crm_list_products",
+  "description": "The product catalogue, with every release and its date.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "support_list_tickets",
+  "description": "List support tickets, optionally filtered.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "customer_id": {
+     "type": "string"
+    },
+    "customer": {
+     "type": "string",
+     "description": "Part of the customer name"
+    },
+    "product": {
+     "type": "string"
+    },
+    "severity": {
+     "type": "string",
+     "description": "S1 | S2 | S3 | S4"
+    },
+    "status": {
+     "type": "string",
+     "description": "Open | Resolved"
+    },
+    "assignee": {
+     "type": "string"
+    },
+    "opened_from": {
+     "type": "string",
+     "description": "ISO date"
+    },
+    "opened_to": {
+     "type": "string",
+     "description": "ISO date"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "offset": {
+     "type": "integer"
+    }
+   },
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "support_get_ticket",
+  "description": "Get one ticket by id, e.g. TKT-0007.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "ticket_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "ticket_id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "support_search",
+  "description": "Keyword search over ticket subjects.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "q": {
+     "type": "string"
+    },
+    "limit": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "q"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "chat_list_channels",
+  "description": "List chat channels.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "chat_list_threads",
+  "description": "List a channel's threads.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "channel": {
+     "type": "string"
+    },
+    "date_from": {
+     "type": "string"
+    },
+    "date_to": {
+     "type": "string"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "offset": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "channel"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "chat_get_thread",
+  "description": "Get a whole chat thread by id, e.g. CHT-0075.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "thread_id": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "thread_id"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "chat_search",
+  "description": "Keyword search over chat messages.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "q": {
+     "type": "string"
+    },
+    "channel": {
+     "type": "string"
+    },
+    "limit": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "q"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "code_list_repos",
+  "description": "List code repositories.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": [],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "code_list_pulls",
+  "description": "List a repository's pull requests.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "state": {
+     "type": "string",
+     "description": "open | merged | closed"
+    },
+    "author": {
+     "type": "string"
+    },
+    "label": {
+     "type": "string"
+    },
+    "limit": {
+     "type": "integer"
+    },
+    "offset": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "repo"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "code_get_pull",
+  "description": "Get one pull request, with its body.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string"
+    },
+    "number": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "repo",
+    "number"
+   ],
+   "additionalProperties": false
+  }
+ },
+ {
+  "name": "code_search",
+  "description": "Keyword search over pull request titles and bodies.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "q": {
+     "type": "string"
+    },
+    "repo": {
+     "type": "string"
+    },
+    "limit": {
+     "type": "integer"
+    }
+   },
+   "required": [
+    "q"
+   ],
+   "additionalProperties": false
+  }
+ }
+]

@@ -1,0 +1,201 @@
+ticket_id,customer_id,customer,product,version,severity,subject,status,opened,resolved,assignee
+TKT-0001,C027,Pinecrest Diagnostics,Lumen Query,2.4,S3,Request to raise the query timeout,Resolved,2025-01-07,2025-01-16,Kenji Alvarez
+TKT-0002,C012,Stonebridge Learning,Lumen Query,2.4,S4,How to connect a second warehouse,Resolved,2025-01-16,2025-01-20,Harry Kim
+TKT-0003,C001,Harbourline Insurance,Lumen Query,2.4,S3,Request to raise the query timeout,Resolved,2025-01-20,2025-01-23,George Larsen
+TKT-0004,C009,Oakridge Learning,Lumen Query,2.4,S2,Request to raise the query timeout,Resolved,2025-01-30,2025-02-07,Kenji Alvarez
+TKT-0005,C027,Pinecrest Diagnostics,Lumen Query,2.4,S3,User cannot see a shared question,Resolved,2025-01-30,2025-02-11,Sneha Liu
+TKT-0006,C011,Kingfisher Networks,Lumen Query,2.4,S3,User cannot see a shared question,Resolved,2025-02-05,2025-02-10,Kenji Alvarez
+TKT-0007,C001,Harbourline Insurance,Beacon Insights,5.2,S1,The percentage-change tile shows an error when the previous period has no data,Resolved,2025-02-10,2025-03-03,Omar Larsen
+TKT-0008,C040,Coldharbour Academy,Driftwood Catalogue,1.6,S2,Search ranking looks wrong,Resolved,2025-02-17,2025-02-20,Sneha Liu
+TKT-0009,C036,Quayside Energy,Lumen Query,2.4,S2,Answers show amounts in the wrong currency for multi-currency tables,Resolved,2025-02-24,2025-03-17,Kenji Alvarez
+TKT-0010,C005,Northgate Stores,Beacon Insights,5.2,S4,Dashboard permissions question,Resolved,2025-02-24,2025-02-24,Harry Kim
+TKT-0011,C019,Seabright Networks,Beacon Insights,5.2,S3,Alert email went to spam,Resolved,2025-03-04,2025-03-11,Kenji Alvarez
+TKT-0012,C027,Pinecrest Diagnostics,Beacon Insights,5.2,S3,Alert email went to spam,Resolved,2025-03-13,2025-03-17,Omar Larsen
+TKT-0013,C028,Starling Power,Lumen Query,2.4,S3,"Column names with spaces are returned without quotes, so the generated SQL fails",Resolved,2025-03-13,2025-03-20,George Larsen
+TKT-0014,C032,Saltmarsh Learning,Lumen Query,2.4,S2,How to connect a second warehouse,Resolved,2025-03-14,2025-03-26,Sneha Liu
+TKT-0015,C001,Harbourline Insurance,Beacon Insights,5.2,S2,How to embed a dashboard in an intranet page,Resolved,2025-03-17,2025-03-18,Kenji Alvarez
+TKT-0016,C002,Ferncastle Stores,Beacon Insights,5.2,S4,Alert email went to spam,Resolved,2025-03-20,2025-03-31,Kenji Alvarez
+TKT-0017,C029,Hollybank Diagnostics,Beacon Insights,5.2,S2,The heatmap colour scale resets when the date range changes,Resolved,2025-03-24,2025-04-02,Omar Larsen
+TKT-0018,C010,Marigold Capital,Driftwood Catalogue,1.6,S3,Search ranking looks wrong,Resolved,2025-04-01,2025-04-14,Omar Larsen
+TKT-0019,C038,Mistral Academy,Driftwood Catalogue,1.6,S4,Access request stuck in pending,Resolved,2025-04-03,2025-04-11,George Larsen
+TKT-0020,C007,Redkite Insurance,Driftwood Catalogue,1.6,S2,Lineage graph slow for a large schema,Resolved,2025-04-08,2025-04-18,Diya Pillai
+TKT-0021,C029,Hollybank Diagnostics,Lumen Query,2.4,S3,User cannot see a shared question,Resolved,2025-04-08,2025-04-21,Diya Pillai
+TKT-0022,C029,Hollybank Diagnostics,Beacon Insights,5.2,S3,Scheduled dashboard emails arrive an hour late after a daylight-saving change,Resolved,2025-04-11,2025-04-15,Kenji Alvarez
+TKT-0023,C033,Rosehill Networks,Beacon Insights,5.2,S4,Dashboard tile shows stale numbers,Resolved,2025-04-17,2025-04-21,Sneha Liu
+TKT-0024,C038,Mistral Academy,Driftwood Catalogue,1.6,S4,Owner field shows a former employee,Resolved,2025-04-25,2025-05-05,George Larsen
+TKT-0025,C026,Meadowlark Networks,Lumen Query,2.4,S2,How to connect a second warehouse,Resolved,2025-04-28,2025-05-05,Sneha Liu
+TKT-0026,C038,Mistral Academy,Driftwood Catalogue,1.6,S3,Request for a new tag category,Resolved,2025-04-28,2025-05-07,George Larsen
+TKT-0027,C003,Brightwater Energy,Lumen Query,2.4,S3,Answer slower than usual for sales questions,Resolved,2025-04-30,2025-05-12,Diya Pillai
+TKT-0028,C038,Mistral Academy,Driftwood Catalogue,1.6,S3,Duplicate datasets appear after a connector is removed and added again,Resolved,2025-05-07,2025-05-19,Harry Kim
+TKT-0029,C004,Copperleaf Capital,Beacon Insights,5.2,S3,Alert email went to spam,Resolved,2025-05-08,2025-05-13,Harry Kim
+TKT-0030,C005,Northgate Stores,Beacon Insights,5.2,S3,Dashboard permissions question,Resolved,2025-05-12,2025-05-21,Harry Kim
+TKT-0031,C032,Saltmarsh Learning,Lumen Query,2.4,S3,User cannot see a shared question,Resolved,2025-05-12,2025-05-16,Harry Kim
+TKT-0032,C006,Silverbirch Networks,Lumen Query,2.4,S3,How to connect a second warehouse,Resolved,2025-05-19,2025-05-23,Sneha Liu
+TKT-0033,C003,Brightwater Energy,Driftwood Catalogue,1.6,S2,Search ranking looks wrong,Resolved,2025-05-19,2025-05-22,Diya Pillai
+TKT-0034,C026,Meadowlark Networks,Lumen Query,2.4,S4,Question about query history export,Resolved,2025-05-21,2025-05-26,Kenji Alvarez
+TKT-0035,C027,Pinecrest Diagnostics,Driftwood Catalogue,1.6,S3,Search ranking looks wrong,Resolved,2025-05-21,2025-05-28,Diya Pillai
+TKT-0036,C012,Stonebridge Learning,Lumen Query,2.4,S2,Answer slower than usual for sales questions,Resolved,2025-05-23,2025-06-02,Harry Kim
+TKT-0037,C021,Willowmere Stores,Driftwood Catalogue,1.6,S3,Owner field shows a former employee,Resolved,2025-05-23,2025-05-27,George Larsen
+TKT-0038,C015,Cloudberry Insurance,Lumen Query,2.4,S4,Request to raise the query timeout,Resolved,2025-05-27,2025-05-30,Kenji Alvarez
+TKT-0039,C007,Redkite Insurance,Driftwood Catalogue,1.6,S4,Search ranking looks wrong,Resolved,2025-06-02,2025-06-06,Sneha Liu
+TKT-0040,C034,Lindenwood Diagnostics,Beacon Insights,5.2,S2,Alert email went to spam,Resolved,2025-06-03,2025-06-12,Sneha Liu
+TKT-0041,C008,Bluestone Academy,Driftwood Catalogue,1.6,S4,Access request stuck in pending,Resolved,2025-06-05,2025-06-16,George Larsen
+TKT-0042,C033,Rosehill Networks,Beacon Insights,5.2,S3,Request for a new chart type,Resolved,2025-06-05,2025-06-05,Sneha Liu
+TKT-0043,C018,Westmere Retail,Beacon Insights,5.2,S3,How to embed a dashboard in an intranet page,Resolved,2025-06-09,2025-06-11,Kenji Alvarez
+TKT-0044,C021,Willowmere Stores,Driftwood Catalogue,1.6,S2,Lineage graph slow for a large schema,Resolved,2025-06-11,2025-06-12,Kenji Alvarez
+TKT-0045,C003,Brightwater Energy,Driftwood Catalogue,1.6,S3,Request for a new tag category,Resolved,2025-06-18,2025-06-19,Omar Larsen
+TKT-0046,C010,Marigold Capital,Driftwood Catalogue,1.6,S4,Request for a new tag category,Resolved,2025-06-23,2025-06-30,Omar Larsen
+TKT-0047,C035,Brackenridge Insurance,Lumen Query,3.0,S3,Follow-up questions lose the filters from the previous question,Resolved,2025-06-30,2025-07-21,Harry Kim
+TKT-0048,C035,Brackenridge Insurance,Lumen Query,3.0,S4,How to connect a second warehouse,Resolved,2025-07-01,2025-07-07,George Larsen
+TKT-0049,C026,Meadowlark Networks,Lumen Query,3.0,S3,Answer slower than usual for sales questions,Resolved,2025-07-07,2025-07-16,Omar Larsen
+TKT-0050,C031,Juniper Insurance,Driftwood Catalogue,1.6,S4,Request for a new tag category,Resolved,2025-07-07,2025-07-17,Diya Pillai
+TKT-0051,C032,Saltmarsh Learning,Lumen Query,3.0,S3,Request to raise the query timeout,Resolved,2025-07-09,2025-07-14,Sneha Liu
+TKT-0052,C032,Saltmarsh Learning,Lumen Query,3.0,S1,The SQL preview shows timestamps in the wrong time zone,Resolved,2025-07-11,2025-07-30,Diya Pillai
+TKT-0053,C005,Northgate Stores,Beacon Insights,5.3,S4,Report schedule missing in the list,Resolved,2025-07-14,2025-07-22,Omar Larsen
+TKT-0054,C030,Elmstead Retail,Beacon Insights,5.3,S3,Report schedule missing in the list,Resolved,2025-07-14,2025-07-21,Diya Pillai
+TKT-0055,C017,Larkspur Manufacturing,Lumen Query,3.0,S4,How to connect a second warehouse,Resolved,2025-07-16,2025-07-21,Kenji Alvarez
+TKT-0056,C014,Sunfield Retail,Beacon Insights,5.3,S4,Dashboard tile shows stale numbers,Resolved,2025-07-17,2025-07-28,Kenji Alvarez
+TKT-0057,C037,Greyfriars Logistics,Beacon Insights,5.3,S4,Request for a new chart type,Resolved,2025-07-28,2025-08-07,Kenji Alvarez
+TKT-0058,C008,Bluestone Academy,Driftwood Catalogue,1.7,S3,The lineage JSON export drops column-level edges,Resolved,2025-07-28,2025-08-11,Sneha Liu
+TKT-0059,C029,Hollybank Diagnostics,Beacon Insights,5.3,S4,Request for a new chart type,Resolved,2025-08-04,2025-08-06,Kenji Alvarez
+TKT-0060,C040,Coldharbour Academy,Driftwood Catalogue,1.7,S3,How to bulk-import glossary terms,Resolved,2025-08-07,2025-08-18,Diya Pillai
+TKT-0061,C038,Mistral Academy,Driftwood Catalogue,1.7,S2,Lineage graphs stop at views created with CREATE OR REPLACE,Resolved,2025-08-07,2025-08-11,George Larsen
+TKT-0062,C035,Brackenridge Insurance,Lumen Query,3.0,S3,How to connect a second warehouse,Resolved,2025-08-11,2025-08-18,George Larsen
+TKT-0063,C019,Seabright Networks,Driftwood Catalogue,1.7,S3,How to bulk-import glossary terms,Resolved,2025-08-14,2025-08-26,Harry Kim
+TKT-0064,C033,Rosehill Networks,Beacon Insights,5.3,S3,PDF exports cut off the last column of wide tables,Resolved,2025-08-18,2025-09-01,Omar Larsen
+TKT-0065,C019,Seabright Networks,Lumen Query,3.0,S3,Answer slower than usual for sales questions,Resolved,2025-08-22,2025-08-27,Sneha Liu
+TKT-0066,C018,Westmere Retail,Lumen Query,3.0,S3,How to connect a second warehouse,Resolved,2025-08-28,2025-09-02,Sneha Liu
+TKT-0067,C019,Seabright Networks,Beacon Insights,5.3,S3,Request for a new chart type,Resolved,2025-09-01,2025-09-11,Harry Kim
+TKT-0068,C040,Coldharbour Academy,Beacon Insights,5.3,S4,Dashboard permissions question,Resolved,2025-09-05,2025-09-15,Kenji Alvarez
+TKT-0069,C018,Westmere Retail,Driftwood Catalogue,1.7,S2,Dataset freshness shows 'unknown' for Apache Iceberg tables,Resolved,2025-09-08,2025-09-29,Kenji Alvarez
+TKT-0070,C017,Larkspur Manufacturing,Beacon Insights,5.3,S4,Report schedule missing in the list,Resolved,2025-09-19,2025-09-22,Harry Kim
+TKT-0071,C001,Harbourline Insurance,Lumen Query,3.0,S3,How to connect a second warehouse,Resolved,2025-09-22,2025-09-29,Sneha Liu
+TKT-0072,C026,Meadowlark Networks,Lumen Query,3.0,S2,Question about query history export,Resolved,2025-09-22,2025-09-25,George Larsen
+TKT-0073,C022,Highmoor Freight,Lumen Query,3.0,S3,User cannot see a shared question,Resolved,2025-09-22,2025-09-22,Kenji Alvarez
+TKT-0074,C019,Seabright Networks,Beacon Insights,5.3,S3,Request for a new chart type,Resolved,2025-09-26,2025-10-02,Sneha Liu
+TKT-0075,C014,Sunfield Retail,Beacon Insights,5.3,S2,Dashboard permissions question,Resolved,2025-09-29,2025-10-06,Harry Kim
+TKT-0076,C018,Westmere Retail,Driftwood Catalogue,1.7,S2,"The nightly metadata sync skips schemas with more than 2,000 tables",Resolved,2025-10-01,2025-10-13,Omar Larsen
+TKT-0077,C027,Pinecrest Diagnostics,Driftwood Catalogue,1.7,S1,Dataset owners are not notified when a dataset is deprecated,Resolved,2025-10-07,2025-10-27,Sneha Liu
+TKT-0078,C040,Coldharbour Academy,Driftwood Catalogue,1.7,S1,The glossary import rejects UTF-8 files that start with a byte-order mark,Resolved,2025-10-10,2025-10-20,Harry Kim
+TKT-0079,C025,Thornbury Stores,Lumen Query,3.0,S4,User cannot see a shared question,Resolved,2025-10-10,2025-10-17,Omar Larsen
+TKT-0080,C013,Ashgrove Retail,Beacon Insights,5.3,S4,Alert email went to spam,Resolved,2025-10-20,2025-10-23,Omar Larsen
+TKT-0081,C018,Westmere Retail,Beacon Insights,5.3,S3,How to embed a dashboard in an intranet page,Resolved,2025-10-20,2025-10-29,Harry Kim
+TKT-0082,C012,Stonebridge Learning,Lumen Query,3.1,S4,How to connect a second warehouse,Resolved,2025-10-27,2025-11-06,Kenji Alvarez
+TKT-0083,C015,Cloudberry Insurance,Beacon Insights,6.0,S4,Report schedule missing in the list,Resolved,2025-10-31,2025-10-31,George Larsen
+TKT-0084,C021,Willowmere Stores,Driftwood Catalogue,1.7,S4,Request for a new tag category,Resolved,2025-11-03,2025-11-10,George Larsen
+TKT-0085,C028,Starling Power,Lumen Query,3.1,S4,Request to raise the query timeout,Resolved,2025-11-03,2025-11-06,Omar Larsen
+TKT-0086,C015,Cloudberry Insurance,Lumen Query,3.1,S4,SQL preview missing for one user,Resolved,2025-11-13,2025-11-18,Kenji Alvarez
+TKT-0087,C009,Oakridge Learning,Lumen Query,3.1,S4,Request to raise the query timeout,Resolved,2025-11-17,2025-11-25,Diya Pillai
+TKT-0088,C027,Pinecrest Diagnostics,Beacon Insights,6.0,S3,Report schedule missing in the list,Resolved,2025-11-24,2025-11-27,George Larsen
+TKT-0089,C040,Coldharbour Academy,Driftwood Catalogue,2.0,S3,Access request stuck in pending,Resolved,2025-12-01,2025-12-08,Diya Pillai
+TKT-0090,C030,Elmstead Retail,Beacon Insights,6.0,S4,Dashboard tile shows stale numbers,Resolved,2025-12-04,2025-12-04,Sneha Liu
+TKT-0091,C009,Oakridge Learning,Lumen Query,3.1,S4,User cannot see a shared question,Resolved,2025-12-04,2025-12-15,Harry Kim
+TKT-0092,C023,Clearbrook Health,Beacon Insights,6.0,S3,Report schedule missing in the list,Resolved,2025-12-08,2025-12-18,Harry Kim
+TKT-0093,C006,Silverbirch Networks,Lumen Query,3.1,S4,Question about query history export,Resolved,2025-12-11,2025-12-23,Diya Pillai
+TKT-0094,C028,Starling Power,Lumen Query,3.1,S2,Answer slower than usual for sales questions,Resolved,2025-12-15,2025-12-15,Sneha Liu
+TKT-0095,C013,Ashgrove Retail,Beacon Insights,6.0,S2,Shared links expire after 24 hours instead of 7 days,Resolved,2025-12-15,2025-12-31,George Larsen
+TKT-0096,C038,Mistral Academy,Driftwood Catalogue,2.0,S4,How to bulk-import glossary terms,Resolved,2025-12-16,2025-12-19,Omar Larsen
+TKT-0097,C007,Redkite Insurance,Driftwood Catalogue,2.0,S3,Owner field shows a former employee,Resolved,2025-12-17,2025-12-23,George Larsen
+TKT-0098,C028,Starling Power,Lumen Query,3.1,S2,Questions written in Hindi return an empty answer,Resolved,2025-12-18,2026-01-07,Sneha Liu
+TKT-0099,C014,Sunfield Retail,Beacon Insights,6.0,S2,Dashboards load slowly when more than 40 tiles use one data source,Resolved,2025-12-29,2026-01-07,Kenji Alvarez
+TKT-0100,C028,Starling Power,Lumen Query,3.1,S3,Request to raise the query timeout,Resolved,2025-12-29,2026-01-07,George Larsen
+TKT-0101,C032,Saltmarsh Learning,Lumen Query,3.1,S3,How to connect a second warehouse,Resolved,2026-01-02,2026-01-12,Diya Pillai
+TKT-0102,C025,Thornbury Stores,Lumen Query,3.1,S3,Request to raise the query timeout,Resolved,2026-01-02,2026-01-12,Sneha Liu
+TKT-0103,C021,Willowmere Stores,Beacon Insights,6.0,S2,Alert email went to spam,Resolved,2026-01-07,2026-01-19,Omar Larsen
+TKT-0104,C020,Amberfield Retail,Driftwood Catalogue,2.0,S3,How to bulk-import glossary terms,Resolved,2026-01-09,2026-01-19,Omar Larsen
+TKT-0105,C016,Ironwood Academy,Lumen Query,3.1,S2,Questions that join more than five tables time out,Resolved,2026-01-09,2026-01-29,Kenji Alvarez
+TKT-0106,C022,Highmoor Freight,Beacon Insights,6.0,S4,How to embed a dashboard in an intranet page,Resolved,2026-01-15,2026-01-19,Sneha Liu
+TKT-0107,C006,Silverbirch Networks,Lumen Query,3.1,S4,How to connect a second warehouse,Resolved,2026-01-16,2026-01-21,Kenji Alvarez
+TKT-0108,C018,Westmere Retail,Driftwood Catalogue,2.0,S4,How to bulk-import glossary terms,Resolved,2026-01-19,2026-01-29,Sneha Liu
+TKT-0109,C031,Juniper Insurance,Beacon Insights,6.0,S3,Embedded dashboards ignore the viewer's locale for number formats,Resolved,2026-02-05,2026-02-09,Kenji Alvarez
+TKT-0110,C006,Silverbirch Networks,Lumen Query,3.1,S3,How to connect a second warehouse,Resolved,2026-02-09,2026-02-11,Kenji Alvarez
+TKT-0111,C009,Oakridge Learning,Lumen Query,3.1,S4,SQL preview missing for one user,Resolved,2026-02-09,2026-02-16,Omar Larsen
+TKT-0112,C002,Ferncastle Stores,Beacon Insights,6.0,S3,Dashboard tile shows stale numbers,Resolved,2026-03-02,2026-03-09,Diya Pillai
+TKT-0113,C030,Elmstead Retail,Lumen Query,3.1,S4,SQL preview missing for one user,Resolved,2026-03-04,2026-03-11,Sneha Liu
+TKT-0114,C016,Ironwood Academy,Lumen Query,3.2,S3,User cannot see a shared question,Resolved,2026-03-09,2026-03-20,Diya Pillai
+TKT-0115,C030,Elmstead Retail,Beacon Insights,6.0,S4,Dashboard tile shows stale numbers,Resolved,2026-03-11,2026-03-20,Kenji Alvarez
+TKT-0116,C023,Clearbrook Health,Driftwood Catalogue,2.0,S4,Search ranking looks wrong,Resolved,2026-03-16,2026-03-16,Sneha Liu
+TKT-0117,C024,Foxglove Learning,Driftwood Catalogue,2.0,S3,Search ranking looks wrong,Resolved,2026-03-17,2026-03-24,George Larsen
+TKT-0118,C021,Willowmere Stores,Beacon Insights,6.1,S4,Alert email went to spam,Resolved,2026-03-23,2026-03-23,George Larsen
+TKT-0119,C033,Rosehill Networks,Beacon Insights,6.1,S3,Dashboard tile shows stale numbers,Resolved,2026-03-23,2026-03-30,Omar Larsen
+TKT-0120,C015,Cloudberry Insurance,Beacon Insights,6.1,S3,Report schedule missing in the list,Resolved,2026-03-23,2026-03-23,Harry Kim
+TKT-0121,C003,Brightwater Energy,Beacon Insights,6.1,S3,Metric alerts fire twice when a dashboard has two filters on the same field,Resolved,2026-03-27,2026-04-14,Sneha Liu
+TKT-0122,C039,Tanglewood Power,Lumen Query,3.2,S4,User cannot see a shared question,Resolved,2026-03-30,2026-04-06,Kenji Alvarez
+TKT-0123,C014,Sunfield Retail,Beacon Insights,6.1,S1,Dark mode makes axis labels unreadable in exported images,Resolved,2026-04-02,2026-04-06,Sneha Liu
+TKT-0124,C018,Westmere Retail,Beacon Insights,6.1,S2,Request for a new chart type,Resolved,2026-04-08,2026-04-16,Kenji Alvarez
+TKT-0125,C035,Brackenridge Insurance,Lumen Query,3.2,S3,Answer slower than usual for sales questions,Resolved,2026-04-13,2026-04-27,Diya Pillai
+TKT-0126,C005,Northgate Stores,Beacon Insights,6.1,S3,Report schedule missing in the list,Resolved,2026-04-16,2026-04-23,Kenji Alvarez
+TKT-0127,C032,Saltmarsh Learning,Lumen Query,3.2,S2,Date filters such as 'last quarter' use the calendar year instead of the fiscal year,Resolved,2026-04-20,2026-05-04,Kenji Alvarez
+TKT-0128,C035,Brackenridge Insurance,Lumen Query,3.2,S2,Question about query history export,Resolved,2026-04-20,2026-04-21,George Larsen
+TKT-0129,C017,Larkspur Manufacturing,Beacon Insights,6.1,S2,Request for a new chart type,Resolved,2026-04-20,2026-05-01,Sneha Liu
+TKT-0130,C027,Pinecrest Diagnostics,Lumen Query,3.2,S2,The explanation panel cites the wrong source table,Resolved,2026-04-23,2026-05-07,Kenji Alvarez
+TKT-0131,C006,Silverbirch Networks,Lumen Query,3.2,S3,User cannot see a shared question,Resolved,2026-04-23,2026-04-23,Harry Kim
+TKT-0132,C019,Seabright Networks,Lumen Query,3.2,S3,Question about query history export,Resolved,2026-04-30,2026-05-08,Omar Larsen
+TKT-0133,C019,Seabright Networks,Driftwood Catalogue,2.1,S2,Search ranking looks wrong,Resolved,2026-05-01,2026-05-04,Harry Kim
+TKT-0134,C008,Bluestone Academy,Beacon Insights,6.1,S4,Dashboard tile shows stale numbers,Resolved,2026-05-06,2026-05-12,Diya Pillai
+TKT-0135,C021,Willowmere Stores,Driftwood Catalogue,2.1,S3,Lineage graph slow for a large schema,Resolved,2026-05-06,2026-05-14,Omar Larsen
+TKT-0136,C017,Larkspur Manufacturing,Beacon Insights,6.1,S3,Report schedule missing in the list,Resolved,2026-05-11,2026-05-14,Kenji Alvarez
+TKT-0137,C016,Ironwood Academy,Lumen Query,3.2,S3,How to connect a second warehouse,Resolved,2026-05-12,2026-05-12,Diya Pillai
+TKT-0138,C038,Mistral Academy,Driftwood Catalogue,2.1,S3,Access requests are sent to former dataset owners,Resolved,2026-05-13,2026-05-18,Harry Kim
+TKT-0139,C017,Larkspur Manufacturing,Beacon Insights,6.1,S2,Report schedule missing in the list,Resolved,2026-05-15,2026-05-25,Omar Larsen
+TKT-0140,C035,Brackenridge Insurance,Lumen Query,3.2,S1,"CSV downloads of a result stop at 10,000 rows",Resolved,2026-05-18,2026-05-27,Harry Kim
+TKT-0141,C009,Oakridge Learning,Lumen Query,3.2,S3,How to connect a second warehouse,Resolved,2026-05-18,2026-05-22,Omar Larsen
+TKT-0142,C012,Stonebridge Learning,Lumen Query,3.2,S4,SQL preview missing for one user,Resolved,2026-05-20,2026-05-25,Omar Larsen
+TKT-0143,C037,Greyfriars Logistics,Beacon Insights,6.1,S4,Alert email went to spam,Resolved,2026-05-22,2026-06-02,Omar Larsen
+TKT-0144,C004,Copperleaf Capital,Driftwood Catalogue,2.1,S2,Personal-data tags are lost when a column is renamed,Resolved,2026-06-08,2026-06-17,Kenji Alvarez
+TKT-0145,C039,Tanglewood Power,Lumen Query,3.2,S2,Row-level permissions are not applied to cached results,Resolved,2026-06-08,2026-06-29,Diya Pillai
+TKT-0146,C004,Copperleaf Capital,Beacon Insights,6.1,S3,How to embed a dashboard in an intranet page,Resolved,2026-06-09,2026-06-18,Kenji Alvarez
+TKT-0147,C009,Oakridge Learning,Lumen Query,3.2,S3,How to connect a second warehouse,Resolved,2026-06-15,2026-06-16,George Larsen
+TKT-0148,C022,Highmoor Freight,Beacon Insights,6.1,S2,People who have left a customer's company still receive alert emails,Resolved,2026-06-22,2026-06-30,Harry Kim
+TKT-0149,C004,Copperleaf Capital,Driftwood Catalogue,2.1,S2,Search returns no results for column names containing underscores,Resolved,2026-06-22,2026-07-01,Omar Larsen
+TKT-0150,C024,Foxglove Learning,Driftwood Catalogue,2.1,S3,How to bulk-import glossary terms,Resolved,2026-06-24,2026-06-29,Diya Pillai
+TKT-0151,C035,Brackenridge Insurance,Lumen Query,3.2,S3,Request to raise the query timeout,Resolved,2026-07-07,2026-07-15,Omar Larsen
+TKT-0152,C015,Cloudberry Insurance,Lumen Query,3.2,S4,User cannot see a shared question,Resolved,2026-07-09,2026-07-21,Diya Pillai
+TKT-0153,C030,Elmstead Retail,Beacon Insights,6.1,S2,Report schedule missing in the list,Resolved,2026-07-10,2026-07-17,Omar Larsen
+TKT-0154,C028,Starling Power,Lumen Query,3.2,S2,Answer slower than usual for sales questions,Resolved,2026-07-13,2026-07-20,Harry Kim
+TKT-0155,C037,Greyfriars Logistics,Lumen Query,3.2,S3,Answer slower than usual for sales questions,Resolved,2026-07-17,2026-07-23,Omar Larsen
+TKT-0156,C026,Meadowlark Networks,Lumen Query,3.2,S3,Answer slower than usual for sales questions,Resolved,2026-07-24,2026-08-03,George Larsen
+TKT-0157,C027,Pinecrest Diagnostics,Driftwood Catalogue,2.1,S3,Lineage graph slow for a large schema,Resolved,2026-07-24,2026-07-27,Sneha Liu
+TKT-0158,C013,Ashgrove Retail,Beacon Insights,6.1,S3,Report schedule missing in the list,Resolved,2026-07-27,2026-07-31,Sneha Liu
+TKT-0159,C015,Cloudberry Insurance,Driftwood Catalogue,2.1,S4,How to bulk-import glossary terms,Resolved,2026-07-30,2026-08-04,Harry Kim
+TKT-0160,C037,Greyfriars Logistics,Beacon Insights,6.1,S3,Dashboard permissions question,Resolved,2026-08-03,2026-08-10,Kenji Alvarez
+TKT-0161,C027,Pinecrest Diagnostics,Driftwood Catalogue,2.1,S4,Lineage graph slow for a large schema,Resolved,2026-08-04,2026-08-07,Diya Pillai
+TKT-0162,C010,Marigold Capital,Driftwood Catalogue,2.1,S3,Owner field shows a former employee,Resolved,2026-08-07,2026-08-10,Kenji Alvarez
+TKT-0163,C025,Thornbury Stores,Lumen Query,4.0,S3,Question about query history export,Resolved,2026-08-11,2026-08-17,Harry Kim
+TKT-0164,C028,Starling Power,Lumen Query,4.0,S3,Answer slower than usual for sales questions,Resolved,2026-08-14,2026-08-18,Sneha Liu
+TKT-0165,C018,Westmere Retail,Beacon Insights,6.2,S4,Report schedule missing in the list,Resolved,2026-08-14,2026-08-24,George Larsen
+TKT-0166,C025,Thornbury Stores,Lumen Query,4.0,S2,SQL preview missing for one user,Resolved,2026-08-17,2026-08-24,Sneha Liu
+TKT-0167,C022,Highmoor Freight,Driftwood Catalogue,2.2,S3,Access request stuck in pending,Resolved,2026-08-20,2026-08-31,George Larsen
+TKT-0168,C004,Copperleaf Capital,Beacon Insights,6.2,S3,Dashboard permissions question,Resolved,2026-08-24,2026-08-31,Kenji Alvarez
+TKT-0169,C010,Marigold Capital,Driftwood Catalogue,2.2,S4,Search ranking looks wrong,Resolved,2026-08-25,2026-09-02,Diya Pillai
+TKT-0170,C025,Thornbury Stores,Lumen Query,4.0,S4,User cannot see a shared question,Resolved,2026-08-25,2026-08-25,Diya Pillai
+TKT-0171,C011,Kingfisher Networks,Driftwood Catalogue,2.2,S3,Owner field shows a former employee,Resolved,2026-09-01,2026-09-02,Harry Kim
+TKT-0172,C038,Mistral Academy,Driftwood Catalogue,2.2,S4,How to bulk-import glossary terms,Resolved,2026-09-02,2026-09-10,Sneha Liu
+TKT-0173,C004,Copperleaf Capital,Driftwood Catalogue,2.2,S3,Request for a new tag category,Resolved,2026-09-02,2026-09-04,Diya Pillai
+TKT-0174,C024,Foxglove Learning,Driftwood Catalogue,2.2,S3,Request for a new tag category,Resolved,2026-09-02,2026-09-14,Diya Pillai
+TKT-0175,C027,Pinecrest Diagnostics,Lumen Query,4.0,S3,How to connect a second warehouse,Resolved,2026-09-15,2026-09-15,Omar Larsen
+TKT-0176,C039,Tanglewood Power,Lumen Query,4.0,S4,User cannot see a shared question,Resolved,2026-09-17,2026-09-28,Diya Pillai
+TKT-0177,C019,Seabright Networks,Lumen Query,4.0,S3,Answer slower than usual for sales questions,Resolved,2026-09-18,2026-09-23,Diya Pillai
+TKT-0178,C029,Hollybank Diagnostics,Lumen Query,4.0,S3,Question about query history export,Resolved,2026-09-18,2026-09-21,Sneha Liu
+TKT-0179,C039,Tanglewood Power,Lumen Query,4.0,S4,Answer slower than usual for sales questions,Resolved,2026-09-21,2026-09-28,Omar Larsen
+TKT-0180,C012,Stonebridge Learning,Lumen Query,4.0,S3,User cannot see a shared question,Resolved,2026-09-25,2026-09-28,Omar Larsen
+TKT-0181,C008,Bluestone Academy,Beacon Insights,6.2,S3,Dashboard permissions question,Resolved,2026-10-08,2026-10-12,Diya Pillai
+TKT-0182,C018,Westmere Retail,Driftwood Catalogue,2.2,S2,Lineage graph slow for a large schema,Resolved,2026-10-08,2026-10-09,Omar Larsen
+TKT-0183,C038,Mistral Academy,Lumen Query,4.0,S4,Request to raise the query timeout,Resolved,2026-10-08,2026-10-13,Harry Kim
+TKT-0184,C038,Mistral Academy,Lumen Query,4.0,S4,Question about query history export,Resolved,2026-10-12,2026-10-16,George Larsen
+TKT-0185,C015,Cloudberry Insurance,Beacon Insights,6.2,S2,Request for a new chart type,Resolved,2026-10-12,2026-10-13,Diya Pillai
+TKT-0186,C021,Willowmere Stores,Driftwood Catalogue,2.2,S3,Access request stuck in pending,Resolved,2026-10-13,2026-10-22,Harry Kim
+TKT-0187,C020,Amberfield Retail,Beacon Insights,6.2,S3,Report schedule missing in the list,Resolved,2026-10-14,2026-10-23,Diya Pillai
+TKT-0188,C014,Sunfield Retail,Beacon Insights,6.2,S2,Alert email went to spam,Resolved,2026-10-22,2026-10-23,Harry Kim
+TKT-0189,C040,Coldharbour Academy,Beacon Insights,6.2,S4,Alert email went to spam,Resolved,2026-10-26,2026-11-02,George Larsen
+TKT-0190,C020,Amberfield Retail,Beacon Insights,6.2,S3,Dashboard tile shows stale numbers,Resolved,2026-10-26,2026-11-02,Kenji Alvarez
+TKT-0191,C020,Amberfield Retail,Driftwood Catalogue,2.2,S3,Request for a new tag category,Resolved,2026-10-29,2026-11-03,Kenji Alvarez
+TKT-0192,C007,Redkite Insurance,Driftwood Catalogue,2.2,S3,How to bulk-import glossary terms,Resolved,2026-10-30,2026-11-02,George Larsen
+TKT-0193,C005,Northgate Stores,Beacon Insights,6.2,S3,Request for a new chart type,Resolved,2026-11-04,2026-11-12,Kenji Alvarez
+TKT-0194,C030,Elmstead Retail,Beacon Insights,6.2,S4,How to embed a dashboard in an intranet page,Resolved,2026-11-06,2026-11-16,Harry Kim
+TKT-0195,C002,Ferncastle Stores,Beacon Insights,6.2,S3,How to embed a dashboard in an intranet page,Resolved,2026-11-12,2026-11-12,Kenji Alvarez
+TKT-0196,C039,Tanglewood Power,Lumen Query,4.0,S4,Request to raise the query timeout,Resolved,2026-11-13,2026-11-24,George Larsen
+TKT-0197,C006,Silverbirch Networks,Lumen Query,4.0,S4,Answer slower than usual for sales questions,Resolved,2026-11-16,2026-11-20,Omar Larsen
+TKT-0198,C021,Willowmere Stores,Driftwood Catalogue,2.2,S3,Access request stuck in pending,Open,2026-12-04,,Harry Kim
+TKT-0199,C008,Bluestone Academy,Driftwood Catalogue,2.2,S3,Lineage graph slow for a large schema,Open,2026-12-07,,Diya Pillai
+TKT-0200,C034,Lindenwood Diagnostics,Beacon Insights,6.2,S4,Report schedule missing in the list,Open,2026-12-18,,George Larsen

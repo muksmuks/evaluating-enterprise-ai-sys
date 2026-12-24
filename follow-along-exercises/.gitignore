@@ -1,0 +1,20 @@
+# local environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# what the notebooks produce (runs, reports, CI baselines): rebuilt on demand
+exercises/outputs/
+
+# generation cache and logs: only needed to regenerate the corpus with a model
+ground-truth/build/drafts/
+ground-truth/build/write.log
+
+# never commit credentials
+.env
+
+# skills saved through the MCP workbench (start_mcp.sh): your own, not part of the release
+system-under-evaluation/skills/

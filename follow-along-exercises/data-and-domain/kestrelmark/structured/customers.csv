@@ -1,0 +1,41 @@
+customer_id,name,industry,region,plan,products,arr_usd,signed_date,renewal_date,account_executive,account_executive_id,customer_success_manager,csm_id,main_contact,main_contact_role
+C001,Harbourline Insurance,Financial services,North America,Enterprise,Beacon Insights; Lumen Query,730000,2023-10-22,2027-10-22,Siddharth Brennan,E044,Aarav Evans,E052,Zofia Kowalski,Head of Data
+C002,Ferncastle Stores,Retail,South-East Asia,Starter,Beacon Insights,12000,2025-02-24,2027-02-24,Siddharth Brennan,E044,Aarav Evans,E052,Chinedu Santos,Head of Data
+C003,Brightwater Energy,Energy,North America,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,834000,2023-01-16,2027-01-16,Rahul Liu,E042,Aarav Evans,E052,Ifeoma Zhang,Chief Technology Officer
+C004,Copperleaf Capital,Financial services,UK and Ireland,Growth,Beacon Insights; Driftwood Catalogue,58000,2022-02-04,2027-02-04,Zoya Fraser,E043,Aarav Evans,E052,Zofia Siddiqui,Chief Technology Officer
+C005,Northgate Stores,Retail,UK and Ireland,Starter,Beacon Insights,38000,2023-12-26,,Astrid Mensah,E045,Aarav Evans,E052,Ifeoma Siddiqui,Head of Data
+C006,Silverbirch Networks,Telecoms,Europe,Starter,Lumen Query,21000,2021-08-11,2027-08-11,Zoya Fraser,E043,Aarav Evans,E052,Zofia Nakamura,Data Platform Manager
+C007,Redkite Insurance,Financial services,UK and Ireland,Starter,Driftwood Catalogue,13000,2025-10-13,2027-10-13,Astrid Mensah,E045,Aarav Evans,E052,Zofia Rossi,Analytics Lead
+C008,Bluestone Academy,Education,Europe,Enterprise,Beacon Insights; Driftwood Catalogue,305000,2026-05-25,2027-05-25,Astrid Mensah,E045,Ishaan Bianchi,E050,Ifeoma Nakamura,Chief Technology Officer
+C009,Oakridge Learning,Education,India,Growth,Lumen Query,41000,2022-08-31,,Zoya Fraser,E043,Aarav Evans,E052,Chinedu Mensah,Head of Data
+C010,Marigold Capital,Financial services,North America,Starter,Driftwood Catalogue,39000,2025-08-16,2027-08-16,Astrid Mensah,E045,Farhan Kelly,E051,Aditya Costa,Analytics Lead
+C011,Kingfisher Networks,Telecoms,South-East Asia,Growth,Driftwood Catalogue; Lumen Query,94000,2025-11-29,,Zoya Fraser,E043,Ishaan Bianchi,E050,Aditya Ferreira,Analytics Lead
+C012,Stonebridge Learning,Education,Europe,Starter,Lumen Query,40000,2024-01-14,2027-01-14,Rahul Liu,E042,Jun Reddy,E053,Aditya Tanaka,Data Platform Manager
+C013,Ashgrove Retail,Retail,India,Growth,Beacon Insights,84000,2022-11-26,2027-11-26,Rahul Liu,E042,Jun Reddy,E053,Chinedu Zhang,Director of Business Intelligence
+C014,Sunfield Retail,Retail,North America,Starter,Beacon Insights,40000,2024-02-02,2027-02-02,Zoya Fraser,E043,Farhan Kelly,E051,Ifeoma Haddad,Head of Data
+C015,Cloudberry Insurance,Financial services,India,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,425000,2023-06-01,2027-06-01,Rahul Liu,E042,Aarav Evans,E052,Aditya Gupta,Head of Data
+C016,Ironwood Academy,Education,India,Starter,Lumen Query,20000,2025-05-30,2027-05-30,Siddharth Brennan,E044,Ishaan Bianchi,E050,Chinedu Murphy,Chief Technology Officer
+C017,Larkspur Manufacturing,Manufacturing,South-East Asia,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,546000,2022-04-30,2027-04-30,Zoya Fraser,E043,Jun Reddy,E053,Aditya Banerjee,Data Platform Manager
+C018,Westmere Retail,Retail,India,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,444000,2022-10-23,,Astrid Mensah,E045,Aarav Evans,E052,Sofia Iyer,Chief Technology Officer
+C019,Seabright Networks,Telecoms,UK and Ireland,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,233000,2023-04-09,2027-04-09,Rahul Liu,E042,Ishaan Bianchi,E050,Ifeoma Murphy,Director of Business Intelligence
+C020,Amberfield Retail,Retail,North America,Growth,Beacon Insights; Driftwood Catalogue,58000,2023-10-14,,Rahul Liu,E042,Aarav Evans,E052,Sofia Menon,Chief Technology Officer
+C021,Willowmere Stores,Retail,Europe,Enterprise,Beacon Insights; Driftwood Catalogue,387000,2022-07-01,2027-07-01,Zoya Fraser,E043,Jun Reddy,E053,Ifeoma Sharma,Head of Data
+C022,Highmoor Freight,Logistics,North America,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,298000,2021-02-23,2027-02-23,Zoya Fraser,E043,Jun Reddy,E053,Chinedu Iyer,Head of Data
+C023,Clearbrook Health,Healthcare,India,Growth,Beacon Insights; Driftwood Catalogue,139000,2026-02-11,2027-02-11,Siddharth Brennan,E044,Jun Reddy,E053,Aditya Novak,Data Platform Manager
+C024,Foxglove Learning,Education,UK and Ireland,Starter,Driftwood Catalogue,39000,2022-02-03,,Astrid Mensah,E045,Ishaan Bianchi,E050,Aditya Weber,Data Platform Manager
+C025,Thornbury Stores,Retail,North America,Starter,Lumen Query,30000,2024-12-28,2027-12-28,Zoya Fraser,E043,Jun Reddy,E053,Sofia Silva,Analytics Lead
+C026,Meadowlark Networks,Telecoms,South-East Asia,Starter,Lumen Query,34000,2021-04-15,2027-04-15,Astrid Mensah,E045,Farhan Kelly,E051,Aditya Mensah,Director of Business Intelligence
+C027,Pinecrest Diagnostics,Healthcare,India,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,886000,2025-06-06,2027-06-06,Zoya Fraser,E043,Jun Reddy,E053,Aditya Kowalski,Analytics Lead
+C028,Starling Power,Energy,Europe,Starter,Lumen Query,23000,2022-07-21,2027-07-21,Siddharth Brennan,E044,Ishaan Bianchi,E050,Aditya Deshpande,Data Platform Manager
+C029,Hollybank Diagnostics,Healthcare,South-East Asia,Enterprise,Beacon Insights; Lumen Query,656000,2022-05-26,2027-05-26,Zoya Fraser,E043,Ishaan Bianchi,E050,Zofia Romero,Director of Business Intelligence
+C030,Elmstead Retail,Retail,South-East Asia,Growth,Beacon Insights; Lumen Query,68000,2024-05-11,2027-05-11,Zoya Fraser,E043,Jun Reddy,E053,Aditya Mehta,Data Platform Manager
+C031,Juniper Insurance,Financial services,North America,Enterprise,Beacon Insights; Driftwood Catalogue; Lumen Query,353000,2022-12-25,2027-12-25,Astrid Mensah,E045,Aarav Evans,E052,Sofia Fraser,Head of Data
+C032,Saltmarsh Learning,Education,UK and Ireland,Starter,Lumen Query,16000,2021-02-25,2027-02-25,Siddharth Brennan,E044,Farhan Kelly,E051,Sofia Santos,Chief Technology Officer
+C033,Rosehill Networks,Telecoms,Europe,Starter,Beacon Insights,32000,2023-08-26,2027-08-26,Astrid Mensah,E045,Farhan Kelly,E051,Zofia Moreau,Chief Technology Officer
+C034,Lindenwood Diagnostics,Healthcare,South-East Asia,Starter,Beacon Insights,32000,2023-08-02,2027-08-02,Astrid Mensah,E045,Aarav Evans,E052,Zofia Murphy,Director of Business Intelligence
+C035,Brackenridge Insurance,Financial services,North America,Growth,Lumen Query,55000,2024-05-02,,Zoya Fraser,E043,Ishaan Bianchi,E050,Aditya Khan,Chief Technology Officer
+C036,Quayside Energy,Energy,UK and Ireland,Enterprise,Beacon Insights; Lumen Query,529000,2025-09-13,,Rahul Liu,E042,Jun Reddy,E053,Sofia Romero,Chief Technology Officer
+C037,Greyfriars Logistics,Logistics,North America,Enterprise,Beacon Insights; Lumen Query,155000,2021-09-04,2027-09-04,Astrid Mensah,E045,Farhan Kelly,E051,Ifeoma Alvarez,Director of Business Intelligence
+C038,Mistral Academy,Education,Europe,Growth,Driftwood Catalogue; Lumen Query,76000,2024-01-13,2027-01-13,Zoya Fraser,E043,Aarav Evans,E052,Sofia Ferreira,Data Platform Manager
+C039,Tanglewood Power,Energy,UK and Ireland,Growth,Lumen Query,71000,2025-11-11,,Siddharth Brennan,E044,Farhan Kelly,E051,Ifeoma Morgan,Head of Data
+C040,Coldharbour Academy,Education,South-East Asia,Enterprise,Beacon Insights; Driftwood Catalogue,527000,2022-06-22,2027-06-22,Rahul Liu,E042,Aarav Evans,E052,Chinedu Joshi,Analytics Lead

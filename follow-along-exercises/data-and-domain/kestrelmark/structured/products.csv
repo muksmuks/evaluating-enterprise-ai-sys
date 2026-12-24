@@ -1,0 +1,4 @@
+product_id,name,description,repository,engineering_manager,product_manager
+PRD-1,Lumen Query,Lumen Query lets business users ask questions of their data warehouse in plain language and returns answers with the SQL it ran.,lumen-query,Oliver Costa,Leela Adeyemi
+PRD-2,Driftwood Catalogue,"Driftwood Catalogue is a data catalogue that tracks datasets, owners, lineage, glossary terms and access requests.",driftwood-catalogue,Emre Rahman,Lucas Sato
+PRD-3,Beacon Insights,"Beacon Insights builds dashboards, scheduled reports and metric alerts on top of company data.",beacon-insights,Meera Hughes,Grace Tran

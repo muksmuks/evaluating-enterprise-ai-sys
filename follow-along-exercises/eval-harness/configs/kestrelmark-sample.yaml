@@ -1,0 +1,42 @@
+# Run configuration: everything a run depends on, in one file. Copy it to evaluate another use case.
+name: kestrelmark-sample
+description: The system under evaluation (mcp-current-system) on the five sample dev questions of the notebooks
+label: medium effort
+
+dataset:
+  source: kestrelmark            # kestrelmark: the frozen benchmark; csv: a ground-truth file of your own (path:)
+  split: dev
+  ids: [Q0002, Q0024, Q0052, Q0109, Q0220]
+  origin: public                 # Kestrelmark is published under CC BY 4.0, so its results may go on a leaderboard
+
+system:                          # the MCP configuration of notebook 04b
+  name: mcp-current-system
+  mcp:
+    server: in-process           # start the workbench here; or a URL, e.g. http://127.0.0.1:8765/mcp (start_mcp.sh)
+    mode: code                   # the model writes programs that call the connectors inside a sandbox
+    sandbox_ttl_s: 600
+    max_turns: 12
+  model: cheapest                # the least costly model your key can use, looked up when the run starts
+  effort: medium
+  repeats: 2                     # each question twice: reliability counts a question only if both are right
+
+judge:
+  model: cheapest
+  effort: low
+  metrics: [correctness, completeness, faithfulness]
+  pass_score: 70
+
+readout:
+  slices: [category, answer_type, hops]
+  targets:                       # acceptance targets; met only when the whole 95% interval clears them
+    reliability: 0.8
+    answer_correctness: 0.8
+    cost_per_1k_questions_usd: 5
+    latency_p95_s: 60
+  compare_with: previous
+
+publish:
+  history: true
+  leaderboard: true
+
+output_dir: ../../exercises/outputs/eval-harness   # relative to this file; outputs/ is not committed

@@ -1,0 +1,6 @@
+{
+ "input": 514110,
+ "output": 404762,
+ "calls": 539,
+ "model": "claude-haiku-5-5"
+}

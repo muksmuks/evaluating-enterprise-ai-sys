@@ -1,0 +1,4 @@
+id,question,answerable,answer_type,answer,answer_list,evidence,category,hops,unanswerable_reason,expected_behaviour
+G001,Where was the 2025 engineering offsite held?,true,entity,Coorg,,CHT-0074,culture,1,,
+G002,Which connectors does Beacon Insights 6.0 support?,true,list,Apache Iceberg; CSV files; DuckDB; Parquet files,Apache Iceberg;CSV files;DuckDB;Parquet files,DOC-0026,product,1,,
+G003,What is the phone number of Chinedu Mensah at Oakridge Learning?,false,none,,,customer:C009,unanswerable,0,unrecorded_attribute,say that the information is not in the available sources

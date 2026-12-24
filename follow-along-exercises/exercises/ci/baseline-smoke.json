@@ -1,0 +1,15 @@
+{
+ "system": "search-v3",
+ "tier": "smoke",
+ "metrics": {
+  "answer_correctness": 0.188,
+  "refusal_accuracy": 0.25,
+  "context_recall": 0.771
+ },
+ "tolerances": {
+  "answer_correctness": 0.059,
+  "refusal_accuracy": 0.109,
+  "context_recall": 0.048
+ },
+ "note": "Tolerances: two standard deviations of run-to-run noise, measured in notebook 10 (30% API errors)."
+}

@@ -1,0 +1,171 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "ground-truth/1",
+  "title": "Ground-truth record",
+  "description": "One question of a ground truth, as the evaluation harness expects it",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "Unique id of the question, e.g. Q0220"
+    },
+    "question": {
+      "type": "string",
+      "description": "The question as a user would ask it"
+    },
+    "answerable": {
+      "type": "boolean",
+      "description": "False when the sources do not hold the answer"
+    },
+    "answer_type": {
+      "enum": [
+        "entity",
+        "text",
+        "number",
+        "date",
+        "id",
+        "list",
+        "boolean",
+        "none"
+      ],
+      "description": "How the answer is compared: none for an unanswerable question, list for several items"
+    },
+    "answer": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "description": "The expected answer; empty (null) when the question is unanswerable"
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Ids of the records the answer rests on: the citations a correct answer gives. At least one for an answerable question"
+    },
+    "answer_list": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "description": "The items of a list answer; required when answer_type is list"
+    },
+    "category": {
+      "type": "string",
+      "description": "A grouping for slices, e.g. people, customer, content"
+    },
+    "hops": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "description": "How many lookups the answer takes; 0 for an unanswerable question"
+    },
+    "split": {
+      "type": "string",
+      "description": "dev or test; when every record has one, dataset.split selects records"
+    },
+    "check": {
+      "enum": [
+        "text",
+        "computed",
+        "absent",
+        null
+      ],
+      "description": "text (found in the sources), computed (from a whole table) or absent (unanswerable)"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Free labels for slicing"
+    },
+    "unanswerable_reason": {
+      "type": "string",
+      "description": "Why an unanswerable question cannot be answered"
+    },
+    "expected_behaviour": {
+      "type": "string",
+      "description": "What the system should do instead of answering"
+    },
+    "probes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Names a wrong answer would mention, e.g. an entity that does not exist"
+    }
+  },
+  "required": [
+    "id",
+    "question",
+    "answerable",
+    "answer_type",
+    "answer",
+    "evidence"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "answerable": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          },
+          "answer_type": {
+            "not": {
+              "const": "none"
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "answerable": {
+            "const": false
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "answer_type": {
+            "const": "none"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "answer_type": {
+            "const": "list"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "answer_list"
+        ],
+        "properties": {
+          "answer_list": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+# Example CI workflow for the evaluation tiers of Chapter 10.
+#
+# To use it, copy this file to .github/workflows/eval.yml at the root of the repository.
+# The job runs from the follow-along-exercises folder. The system under evaluation is
+# a language model on the MCP workbench (mcp-current-system), so every tier costs money and the
+# tiers are sized for that. Each tier compares the system against a committed baseline
+# and fails the job when a gated metric regresses beyond its tolerance:
+#
+#   sample    every push            the 5 notebook questions, well under a US cent
+#   smoke     every pull request    20 questions, about a US cent
+#   standard  nightly               the dev split (72 questions), a few US cents
+#   full      on demand             the test split (313 questions), well under a US dollar
+#
+# Costs are for the least costly model available (chosen at run time from the Models
+# API); set the repository variable KESTREL_MODEL to pin one. The API key comes from
+# the repository secret ANTHROPIC_API_KEY. Without the secret (a fork, say), the gate
+# step is skipped and the tests still run.
+#
+# Record or refresh a baseline (after a release, deliberately, never automatically):
+#   python -m evalkit.gate --system mcp-current-system --tier sample \
+#       --baseline exercises/ci/baseline-sample.json --write-baseline
+name: eval
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 2 * * *"          # nightly, 02:00 UTC
+  workflow_dispatch:
+    inputs:
+      tier:
+        description: "sample, smoke, standard or full"
+        default: full
+
+concurrency:
+  group: eval-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: follow-along-exercises
+    env:
+      SYSTEM: mcp-current-system
+      TIER: ${{ github.event_name == 'push' && 'sample' || github.event_name == 'pull_request' && 'smoke' || github.event_name == 'schedule' && 'standard' || inputs.tier || 'full' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      KESTREL_MODEL: ${{ vars.KESTREL_MODEL }}
+      KESTREL_NO_PROMPT: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: follow-along-exercises/pyproject.toml
+
+      - name: Cache the embedding model
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/chroma
+          key: chroma-onnx-minilm
+
+      - name: Install
+        run: python -m pip install -e .
+
+      - name: Check the environment (manifest, start-up, one call per access pattern)
+        run: python -m kestrel_env.check
+
+      - name: Unit tests, including the reachability of every answer
+        run: python -m pytest -q tests
+
+      - name: Regression gate
+        if: env.ANTHROPIC_API_KEY != ''
+        run: >
+          python -m evalkit.gate --system "$SYSTEM" --tier "$TIER"
+          --baseline "exercises/ci/baseline-$TIER.json"
+
+      - name: Keep the per-question traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-${{ env.TIER }}-${{ github.sha }}
+          path: follow-along-exercises/exercises/outputs/runs/
+          retention-days: 30

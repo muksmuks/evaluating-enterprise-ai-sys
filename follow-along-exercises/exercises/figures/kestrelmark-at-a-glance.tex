@@ -1,0 +1,100 @@
+% Kestrelmark at a glance, for notebook 01: the company, what its seven systems hold, the questions people ask,
+% and the evaluation loop the notebook runs with the system as a black box.
+% Build: lualatex kestrelmark-at-a-glance.tex  (then pdftocairo -png -r 200 -singlefile)
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{IBM Plex Sans}
+\usetikzlibrary{positioning,fit,arrows.meta,backgrounds,calc}
+
+\definecolor{accent}{HTML}{3E6589}
+\definecolor{boxbg}{HTML}{F5F0E3}
+\definecolor{amber}{HTML}{D9A44A}
+\definecolor{calm}{HTML}{EAF4EC}
+\definecolor{warn}{HTML}{B3372B}
+\definecolor{ink}{HTML}{2B2B2B}
+\definecolor{soft}{HTML}{8A8A8A}
+
+\begin{document}\hyphenpenalty=10000\exhyphenpenalty=10000
+\begin{tikzpicture}[
+  font={\fontsize{7}{8.4}\selectfont\hyphenpenalty=10000\exhyphenpenalty=10000}, text=ink,
+  >={Stealth[length=5pt]},
+  item/.style={draw=#1, fill=white, rounded corners=2pt, line width=0.6pt, align=center,
+               minimum width=3.6cm, text width=3.45cm, minimum height=0.62cm, inner sep=2.5pt},
+  item/.default=accent,
+  sys/.style={item, align=left, minimum width=5.9cm, text width=5.75cm},
+  ask/.style={item=amber, fill=amber!12, align=left, minimum width=4.4cm, text width=4.25cm,
+              font=\fontsize{6.6}{8}\selectfont},
+  head/.style={font=\fontsize{8}{9.6}\selectfont\bfseries, text=accent, align=center},
+  sub/.style={font=\fontsize{6.3}{7.6}\selectfont\itshape, text=soft, align=center},
+  group/.style={draw=#1, fill=#1!6, rounded corners=4pt, line width=0.8pt, inner sep=5pt},
+  group/.default=accent,
+  flow/.style={->, line width=1.0pt, draw=accent},
+  lstep/.style={draw=accent, fill=white, rounded corners=2pt, line width=0.6pt, align=center,
+               text width=2.55cm, minimum height=1.25cm, inner sep=2.5pt},
+  band/.style={font=\fontsize{9}{10.8}\selectfont\bfseries, text=ink, anchor=west},
+]
+
+% ================================================================== band 1: the domain
+\node[band] (b1) at (-2.1,0.8) {1 \enspace The domain: what you can ask about};
+
+% ------------------------------------------------------------------ the company
+\node[head] (hA) at (0,0) {Kestrelmark};
+\node[sub, below=0.02cm of hA] (sA) {an invented software company};
+\node[item, below=0.2cm of sA] (p1) {\textbf{65 people}\\in 11 teams};
+\node[item, below=0.12cm of p1] (p2) {\textbf{5 offices}\\Bengaluru, Pune, London,\\Austin, Singapore};
+\node[item, below=0.12cm of p2] (p3) {\textbf{3 products}\\Lumen Query, Driftwood\\Catalogue, Beacon Insights};
+\node[item, below=0.12cm of p3] (p4) {\textbf{40 customers}};
+\node[item, below=0.12cm of p4] (p5) {\textbf{Records}\\Jan 2025 to Dec 2026};
+\begin{scope}[on background layer]
+  \node[group, fit=(hA)(sA)(p1)(p5)] (gA) {};
+\end{scope}
+
+% ------------------------------------------------------------------ the seven systems
+\node[head] (hB) at (5.75,0) {Seven systems, and what they hold};
+\node[sub, below=0.02cm of hB] (sB) {where the answers are};
+\node[sys, below=0.2cm of sB] (s1) {\textbf{HR}\enspace 65 employees: team, title,\\manager, office, start date};
+\node[sys, below=0.1cm of s1] (s2) {\textbf{Boxshare}\enspace 45 documents: admin guides,\\release notes, design docs, policies};
+\node[sys, below=0.1cm of s2] (s3) {\textbf{Meetings}\enspace 41 transcripts: product syncs,\\customer reviews, incident reviews, pricing};
+\node[sys, below=0.1cm of s3] (s4) {\textbf{CRM}\enspace 40 customers, 102 deals:\\plan, owners, products, revenue};
+\node[sys, below=0.1cm of s4] (s5) {\textbf{Support}\enspace 200 tickets: customer, product,\\severity, status, assignee};
+\node[sys, below=0.1cm of s5] (s6) {\textbf{Chat}\enspace 221 threads in 7 channels};
+\node[sys, below=0.1cm of s6] (s7) {\textbf{Code}\enspace 230 pull requests in 3 repositories};
+\begin{scope}[on background layer]
+  \node[group, fit=(hB)(sB)(s1)(s7)] (gB) {};
+\end{scope}
+
+% ------------------------------------------------------------------ the questions
+\node[head] (hC) at (11.75,0) {Questions people ask};
+\node[sub, below=0.02cm of hC] (sC) {by information need: 385 in the benchmark};
+\node[ask, below=0.2cm of sC] (q1) {\textbf{Content}\enspace Where was the 2025\\engineering offsite held?};
+\node[ask, below=0.12cm of q1] (q2) {\textbf{People}\enspace Who is Ava Fraser's\\manager?};
+\node[ask, below=0.12cm of q2] (q3) {\textbf{Customer}\enspace Which plan is Ironwood\\Academy on?};
+\node[ask, below=0.12cm of q3] (q4) {\textbf{Artifact}\enspace Find the release notes\\for Beacon Insights 6.0.};
+\node[ask, draw=warn, fill=warn!6, below=0.12cm of q4] (q5) {\textbf{\textcolor{warn}{No answer}}\enspace What is Priya Costa's\\salary? \textit{(never recorded: say so)}};
+\begin{scope}[on background layer]
+  \node[group=amber, fit=(hC)(sC)(q1)(q5)] (gC) {};
+\end{scope}
+
+\draw[flow] (gA.east) -- node[sub, above, text=ink, text width=0.9cm] {works\\in} (gA.east -| gB.west);
+\draw[flow, draw=amber] (gB.east |- gC.west) -- node[sub, above, text=ink, text width=0.9cm] {answers\\in} (gC.west);
+
+% ================================================================== band 2: the loop
+\coordinate (top2) at ($(gB.south)+(0,-0.75)$);
+\node[band] (b2) at (top2 -| b1.west) {2 \enspace This notebook: the evaluation loop, with the system as a black box};
+
+\node[lstep, fill=amber!12, draw=amber, below=0.3cm of b2.south west, anchor=north west] (l1)
+  {\textbf{A question}\\with a known answer\\and its evidence ids};
+\node[lstep, right=0.55cm of l1, fill=ink!85, draw=ink, text=white] (l2)
+  {\textbf{System under}\\\textbf{evaluation}\\search v1, v2, v3};
+\node[lstep, right=0.55cm of l2] (l3) {\textbf{Response}\\answer, citations,\\trace of tool calls};
+\node[lstep, right=0.55cm of l3] (l4) {\textbf{Score}\\right answer?\\saw the evidence?};
+\node[lstep, right=0.55cm of l4, fill=calm] (l5) {\textbf{Decision}\\is v2 better than v1?\\what regressed?};
+\foreach \a/\b in {l1/l2, l2/l3, l3/l4, l4/l5} \draw[flow] (\a) -- (\b);
+\node[sub, below=0.05cm of l2, text=ink] {inside: Chapter 3, notebook 03};
+\draw[flow, draw=amber, rounded corners=4pt] (l1.south) -- ++(0,-0.55) -| node[sub, pos=0.25, below, text=ink] {gold answer and evidence} (l4.south);
+\coordinate (lowest) at ($(l1.south)+(0,-0.75)$);
+\begin{scope}[on background layer]
+  \node[group=soft, fill=boxbg, fit=(b2)(l1)(l5)(lowest)] {};
+\end{scope}
+\end{tikzpicture}
+\end{document}

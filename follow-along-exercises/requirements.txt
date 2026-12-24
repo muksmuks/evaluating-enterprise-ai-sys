@@ -1,0 +1,3 @@
+# Everything the follow-along exercises need. setup.sh / setup.ps1 install it for you.
+# requirements-lock.txt pins the exact versions the notebooks were last run with.
+-e .

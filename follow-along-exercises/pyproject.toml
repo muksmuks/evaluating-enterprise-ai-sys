@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kestrelmark-follow-along"
+version = "1.0.0"
+description = "Follow-along exercises for Evaluating Enterprise AI Systems: a benchmark, its systems, and the notebooks that evaluate them"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = "MIT AND CC-BY-4.0"         # code MIT, data CC BY 4.0: see LICENSE.md
+dependencies = [
+    # the environment: in-memory vector databases and the system APIs
+    "chromadb>=1.5.7,<1.6",
+    "tokenizers>=0.21,<0.23",   # tokenizers 1.0 removed an API chromadb's default embedding function uses
+    "fastapi>=0.115,<1",
+    "uvicorn>=0.30",
+    "httpx>=0.27",
+    # the MCP server (the workbench) and the client the notebooks use
+    "mcp>=2.4,<3",
+    # analysis and charts
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "matplotlib>=3.8",
+    "tabulate>=0.9",            # DataFrame.to_markdown, for reports
+    "pyyaml>=6",                # the evaluation harness's run configurations
+    # notebooks
+    "jupyterlab>=4.2,<5",
+    "ipykernel>=6.29",
+    "nbclient>=0.10",
+    "nbformat>=5.10",
+    # optional language-model parts (agent, judge); used only when credentials are set
+    "anthropic>=2.20,<3",
+    # tests
+    "pytest>=8",
+]
+
+[tool.setuptools]
+packages = ["kestrel_env", "kestrel_assistant", "kestrel_mcp", "evalkit", "eval_harness"]
+
+[tool.setuptools.package-dir]
+kestrel_env = "data-and-domain/kestrel_env"
+kestrel_assistant = "system-under-evaluation/kestrel_assistant"
+kestrel_mcp = "system-under-evaluation/kestrel_mcp"
+evalkit = "exercises/evalkit"
+eval_harness = "eval-harness/eval_harness"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

@@ -1,0 +1,16 @@
+version_id,product,version,release_date,release_notes,admin_guide
+lumen-query-2.4,Lumen Query,2.4,2025-02-03,DOC-0007,DOC-0006
+lumen-query-3.0,Lumen Query,3.0,2025-06-09,DOC-0016,DOC-0015
+lumen-query-3.1,Lumen Query,3.1,2025-10-14,DOC-0025,DOC-0024
+lumen-query-3.2,Lumen Query,3.2,2026-03-06,DOC-0032,DOC-0031
+lumen-query-4.0,Lumen Query,4.0,2026-07-27,DOC-0041,DOC-0040
+driftwood-catalogue-1.6,Driftwood Catalogue,1.6,2025-02-17,DOC-0010,DOC-0009
+driftwood-catalogue-1.7,Driftwood Catalogue,1.7,2025-07-14,DOC-0020,DOC-0019
+driftwood-catalogue-2.0,Driftwood Catalogue,2.0,2025-11-19,DOC-0029,DOC-0028
+driftwood-catalogue-2.1,Driftwood Catalogue,2.1,2026-04-15,DOC-0036,DOC-0035
+driftwood-catalogue-2.2,Driftwood Catalogue,2.2,2026-08-17,DOC-0045,DOC-0044
+beacon-insights-5.2,Beacon Insights,5.2,2025-02-03,DOC-0005,DOC-0004
+beacon-insights-5.3,Beacon Insights,5.3,2025-06-16,DOC-0018,DOC-0017
+beacon-insights-6.0,Beacon Insights,6.0,2025-10-27,DOC-0027,DOC-0026
+beacon-insights-6.1,Beacon Insights,6.1,2026-03-19,DOC-0034,DOC-0033
+beacon-insights-6.2,Beacon Insights,6.2,2026-08-05,DOC-0043,DOC-0042

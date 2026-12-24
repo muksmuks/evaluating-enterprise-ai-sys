@@ -1,0 +1,66 @@
+employee_id,name,title,team,office,manager_id,start_date,email
+E001,Tara Costa,Chief Executive Officer,Leadership,Bengaluru,,2020-01-20,tara.costa@kestrelmark.example
+E002,Ananya Ferreira,Chief Technology Officer,Leadership,Bengaluru,E001,2023-09-19,ananya.ferreira@kestrelmark.example
+E003,Isla Larsen,VP Engineering,Leadership,Pune,E002,2021-03-07,isla.larsen@kestrelmark.example
+E004,Wei Okafor,VP Sales,Leadership,London,E001,2022-04-07,wei.okafor@kestrelmark.example
+E005,Mateo Rao,Head of Customer Success,Customer Success,London,E001,2022-12-29,mateo.rao@kestrelmark.example
+E006,Diego Deshpande,Head of Support,Support,Bengaluru,E002,2022-01-07,diego.deshpande@kestrelmark.example
+E007,Ethan Schmidt,Head of People,People,Bengaluru,E001,2024-11-01,ethan.schmidt@kestrelmark.example
+E008,Ava Fraser,Chief Financial Officer,Finance,London,E001,2022-12-12,ava.fraser@kestrelmark.example
+E009,Kwame Demir,General Counsel,Legal,London,E001,2023-06-10,kwame.demir@kestrelmark.example
+E010,Oliver Costa,Engineering Manager,Lumen Query,London,E003,2023-05-10,oliver.costa@kestrelmark.example
+E011,Leela Adeyemi,Product Manager,Lumen Query,London,E002,2019-11-09,leela.adeyemi@kestrelmark.example
+E012,Lars Wang,Product Designer,Lumen Query,Austin,E011,2022-03-25,lars.wang@kestrelmark.example
+E013,Nisha Okafor,Staff Engineer,Lumen Query,Singapore,E010,2022-03-22,nisha.okafor@kestrelmark.example
+E014,Kabir Evans,Software Engineer,Lumen Query,Bengaluru,E010,2023-11-10,kabir.evans@kestrelmark.example
+E015,Vikram Bose,Staff Engineer,Lumen Query,Singapore,E010,2022-07-23,vikram.bose@kestrelmark.example
+E016,Marek Reddy,Software Engineer,Lumen Query,Singapore,E010,2020-07-08,marek.reddy@kestrelmark.example
+E017,Aiko Yilmaz,Senior Software Engineer,Lumen Query,Bengaluru,E010,2025-03-04,aiko.yilmaz@kestrelmark.example
+E018,Mei Morgan,Senior Software Engineer,Lumen Query,Austin,E010,2023-06-20,mei.morgan@kestrelmark.example
+E019,Emre Rahman,Engineering Manager,Driftwood Catalogue,Austin,E003,2023-06-06,emre.rahman@kestrelmark.example
+E020,Lucas Sato,Product Manager,Driftwood Catalogue,Austin,E002,2019-06-12,lucas.sato@kestrelmark.example
+E021,Chloe Walsh,Product Designer,Driftwood Catalogue,Bengaluru,E020,2021-10-01,chloe.walsh@kestrelmark.example
+E022,Camila Kelly,Software Engineer,Driftwood Catalogue,Pune,E019,2023-12-20,camila.kelly@kestrelmark.example
+E023,Yusuf Hughes,Senior Software Engineer,Driftwood Catalogue,Singapore,E019,2021-12-26,yusuf.hughes@kestrelmark.example
+E024,Liam Brennan,Staff Engineer,Driftwood Catalogue,Singapore,E019,2023-10-10,liam.brennan@kestrelmark.example
+E025,Freya Costa,Software Engineer,Driftwood Catalogue,Pune,E019,2025-11-27,freya.costa@kestrelmark.example
+E026,Jack Chen,Senior Software Engineer,Driftwood Catalogue,Singapore,E019,2021-05-03,jack.chen@kestrelmark.example
+E027,Noah Chen,Staff Engineer,Driftwood Catalogue,Austin,E019,2019-05-02,noah.chen@kestrelmark.example
+E028,Meera Hughes,Engineering Manager,Beacon Insights,Austin,E003,2019-04-21,meera.hughes@kestrelmark.example
+E029,Grace Tran,Product Manager,Beacon Insights,Singapore,E002,2022-03-16,grace.tran@kestrelmark.example
+E030,Zainab Thompson,Product Designer,Beacon Insights,London,E029,2023-11-03,zainab.thompson@kestrelmark.example
+E031,Giulia Santos,Software Engineer,Beacon Insights,Pune,E028,2021-05-05,giulia.santos@kestrelmark.example
+E032,Amelia Alvarez,Software Engineer,Beacon Insights,Austin,E028,2023-11-04,amelia.alvarez@kestrelmark.example
+E033,Arjun Mensah,Senior Software Engineer,Beacon Insights,Singapore,E028,2019-04-23,arjun.mensah@kestrelmark.example
+E034,Pierre Alvarez,Staff Engineer,Beacon Insights,Bengaluru,E028,2022-05-12,pierre.alvarez@kestrelmark.example
+E035,Hiroshi Adeyemi,Senior Software Engineer,Beacon Insights,Singapore,E028,2026-06-03,hiroshi.adeyemi@kestrelmark.example
+E036,Luca Clarke,Senior Software Engineer,Beacon Insights,Pune,E028,2023-07-07,luca.clarke@kestrelmark.example
+E037,Kavya Demir,Engineering Manager,Platform,Pune,E003,2020-10-03,kavya.demir@kestrelmark.example
+E038,Ingrid Adeyemi,Security Lead,Platform,Pune,E037,2020-03-17,ingrid.adeyemi@kestrelmark.example
+E039,Valentina Hayes,Site Reliability Engineer,Platform,Pune,E037,2019-12-02,valentina.hayes@kestrelmark.example
+E040,Rohan Doyle,Site Reliability Engineer,Platform,Austin,E037,2022-06-08,rohan.doyle@kestrelmark.example
+E041,Amara Fraser,Software Engineer,Platform,London,E037,2021-04-21,amara.fraser@kestrelmark.example
+E042,Rahul Liu,Account Executive,Sales,Austin,E004,2022-02-27,rahul.liu@kestrelmark.example
+E043,Zoya Fraser,Account Executive,Sales,Bengaluru,E004,2020-10-27,zoya.fraser@kestrelmark.example
+E044,Siddharth Brennan,Account Executive,Sales,London,E004,2020-11-29,siddharth.brennan@kestrelmark.example
+E045,Astrid Mensah,Account Executive,Sales,London,E004,2024-07-09,astrid.mensah@kestrelmark.example
+E046,Hana Novak,Account Executive,Sales,London,E004,2026-01-26,hana.novak@kestrelmark.example
+E047,Elif Demir,Account Executive,Sales,London,E004,2019-07-14,elif.demir@kestrelmark.example
+E048,Lin Byrne,Sales Engineer,Sales,London,E004,2023-03-17,lin.byrne@kestrelmark.example
+E049,Sven Murphy,Sales Engineer,Sales,Bengaluru,E004,2019-04-03,sven.murphy@kestrelmark.example
+E050,Ishaan Bianchi,Customer Success Manager,Customer Success,London,E005,2024-01-03,ishaan.bianchi@kestrelmark.example
+E051,Farhan Kelly,Customer Success Manager,Customer Success,Singapore,E005,2023-02-18,farhan.kelly@kestrelmark.example
+E052,Aarav Evans,Customer Success Manager,Customer Success,Pune,E005,2024-01-22,aarav.evans@kestrelmark.example
+E053,Jun Reddy,Customer Success Manager,Customer Success,Singapore,E005,2023-06-15,jun.reddy@kestrelmark.example
+E054,Camille Haddad,Customer Success Manager,Customer Success,Bengaluru,E005,2024-01-08,camille.haddad@kestrelmark.example
+E055,Priya Costa,Customer Success Manager,Customer Success,Singapore,E005,2024-04-29,priya.costa@kestrelmark.example
+E056,George Larsen,Support Engineer,Support,Austin,E006,2023-06-29,george.larsen@kestrelmark.example
+E057,Kenji Alvarez,Support Engineer,Support,Singapore,E006,2019-05-05,kenji.alvarez@kestrelmark.example
+E058,Diya Pillai,Support Engineer,Support,Singapore,E006,2022-05-16,diya.pillai@kestrelmark.example
+E059,Sneha Liu,Support Engineer,Support,Pune,E006,2020-11-08,sneha.liu@kestrelmark.example
+E060,Omar Larsen,Support Engineer,Support,Singapore,E006,2023-07-23,omar.larsen@kestrelmark.example
+E061,Harry Kim,Support Engineer,Support,Singapore,E006,2020-09-05,harry.kim@kestrelmark.example
+E062,Mia Novak,People Partner,People,Austin,E007,2019-07-12,mia.novak@kestrelmark.example
+E063,Yuki Berg,Finance Analyst,Finance,Singapore,E008,2025-07-29,yuki.berg@kestrelmark.example
+E064,Layla Sinclair,Finance Analyst,Finance,Bengaluru,E008,2022-11-06,layla.sinclair@kestrelmark.example
+E065,Tunde Romero,Legal Counsel,Legal,Singapore,E009,2021-09-13,tunde.romero@kestrelmark.example
