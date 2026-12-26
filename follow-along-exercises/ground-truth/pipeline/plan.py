@@ -9,7 +9,8 @@ It writes:
 
 write.py then asks a language model to write each text artifact, and must
 keep every string in the brief's `must_include` list word for word. Each
-answer is one of those strings, so the answer key stays true to the text.
+answer is one of those strings, an artifact's id or a value in the tables
+written here, so the answer key stays true to the text.
 """
 from __future__ import annotations
 

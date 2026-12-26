@@ -1,4 +1,4 @@
-% Architecture of the Kestrelmark workbench: a host (outer loop) connects over MCP to a server that
+% Architecture of the Kestrelmark workbench: a host (outer loop) connects over MCP, its only link, to a server that
 % runs the model's code in a sandbox per query; the sandbox reaches the systems only through a bridge.
 % Build: lualatex workbench-architecture.tex  (then pdftocairo -png -r 300 for the book)
 \documentclass[tikz,border=4pt]{standalone}
@@ -37,8 +37,8 @@
 % ------------------------------------------------------------------ the host: outer loop
 \node[head] (hA) at (0,0) {Host};
 \node[sub, below=0.02cm of hA] (sA) {outer loop: model turns};
-\node[item, minimum height=1.05cm] (llm) at (0,-1.15) {\textbf{Language model}\\plans, writes code,\\reads output, answers};
-\node[item, minimum height=1.05cm] (client) at (0,-2.7) {\textbf{MCP client}\\Claude, an OpenAI\\agent, any MCP host};
+\node[item, minimum height=0.95cm] (llm) at (0,-1.1) {\textbf{Language model}\\plans, writes code,\\reads output, answers};
+\node[item, minimum height=1.45cm] (client) at (0,-2.7) {\textbf{MCP client}\\in Claude, OpenAI or\\any MCP host: the only\\link to the server};
 \begin{scope}[on background layer]
   \node[group, fit=(hA)(sA)(llm)(client)] (gA) {};
 \end{scope}
@@ -49,8 +49,8 @@
 % ------------------------------------------------------------------ the server
 \node[head] (hB) at (6.6,0) {Workbench: MCP server};
 \node[sub, below=0.02cm of hB] (sB) {stdio or streamable HTTP};
-\node[item, minimum height=1.05cm] (manifest) at (4.75,-1.15) {\textbf{Manifest}\\connectors, policy,\\skills};
-\node[item, minimum height=1.05cm] (tools) at (4.75,-2.7) {\textbf{MCP tools}\\execute, save\_skill,\\list\_skills, get\_trace};
+\node[item, minimum height=1.05cm] (manifest) at (4.75,-1.15) {\textbf{Manifest}\\connectors, policy, skills;\\an MCP resource};
+\node[item, minimum height=1.05cm] (tools) at (4.75,-2.7) {\textbf{MCP tools}\\execute, get\_manifest,\\save\_skill, list\_skills,\\get\_trace};
 \node[item, minimum height=1.05cm] (skills) at (8.45,-1.15) {\textbf{Skill store}\\SKILL.md + skill.py};
 \node[item, fill=calm, minimum height=1.05cm] (sbx) at (8.45,-2.7) {\textbf{Sandbox}, one per query\\state kept, fixed lifetime,\\no credentials};
 \node[item, minimum height=1.05cm] (bridge) at (8.45,-4.25) {\textbf{Bridge}\\checks token, applies\\policy, logs each call};
@@ -73,9 +73,11 @@
 \end{scope}
 
 % ------------------------------------------------------------------ flows
-\draw[flow, soft, line width=0.6pt, dashed] (llm.east) -- node[lbl, above=1pt, text=soft] {reads} (manifest.west);
-\draw[flow] ([yshift=4pt]client.east) -- node[lbl, above=1pt] {code} ([yshift=4pt]tools.west);
-\draw[flow] ([yshift=-4pt]tools.west) -- node[lbl, below=1pt] {output} ([yshift=-4pt]client.east);
+\draw[flow] ([xshift=-5pt]llm.south) -- node[lbl, left=2pt, fill=none] {tool calls} ([xshift=-5pt]client.north);
+\draw[flow] ([xshift=5pt]client.north) -- node[lbl, right=2pt, fill=none] {results} ([xshift=5pt]llm.south);
+\draw[flow] (manifest.west) -- ++(-0.55,0) |- node[lbl, pos=0.25, rotate=90] {manifest} ([yshift=13pt]client.east);
+\draw[flow] ([yshift=-1pt]client.east) -- node[lbl, above=1pt] {code} ([yshift=-1pt]tools.west);
+\draw[flow] ([yshift=-13pt]tools.west) -- node[lbl, below=1pt] {output} ([yshift=-13pt]client.east);
 \draw[flow] (tools.east) -- node[lbl, above=1pt] {execute} (sbx.west);
 \draw[flow, soft, line width=0.6pt, dashed] (tools.north east) -- node[lbl, text=soft, pos=0.55, right=3pt, fill=none] {save\_skill} (skills.south west);
 \draw[flow] (skills.south) -- node[lbl, right=1pt] {skills.run()} (sbx.north);
