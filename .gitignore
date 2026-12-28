@@ -1,0 +1,5 @@
+# Editor settings
+.idea/
+
+# Generated when the package is installed
+*.egg-info/
