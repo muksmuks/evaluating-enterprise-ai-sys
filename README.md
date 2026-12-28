@@ -5,6 +5,11 @@
 This is the **companion code site** for the book. Every chapter's code, notebooks, dataset and evaluation
 harness are here, so you can run each step of the book on your own computer.
 
+⭐ **If this code helps you, please [star the repository](https://github.com/muksmuks/evaluating-enterprise-ai-systems).**
+A star helps other engineers find it, and tells me the companion code is worth keeping up to date.
+
+[![GitHub stars](https://img.shields.io/github/stars/muksmuks/evaluating-enterprise-ai-systems?style=social)](https://github.com/muksmuks/evaluating-enterprise-ai-systems/stargazers)
+
 <p align="center">
   <img src="assets/front-cover.png" alt="Front cover of Evaluating Enterprise AI Systems" width="380">
   &nbsp;&nbsp;
@@ -55,6 +60,9 @@ jupyter lab exercises/
 
 You need Python 3.10 to 3.13. The notebooks that call a model need an Anthropic API key; see
 [MODEL-SETUP.md](follow-along-exercises/MODEL-SETUP.md).
+
+Finished a notebook and found it useful? ⭐ [Star the repository](https://github.com/muksmuks/evaluating-enterprise-ai-systems)
+so others can find it too.
 
 ## Licence
 
