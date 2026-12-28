@@ -17,8 +17,8 @@ available, and all of them together cost well under USD 1. See [MODEL-SETUP.md](
 You need Python 3.10 to 3.13 and about 1.5 GB of disk space.
 
 ```bash
-git clone https://github.com/muksmuks/evaluating-enterprise-ai-sys.git
-cd evaluating-enterprise-ai-sys/follow-along-exercises
+git clone https://github.com/muksmuks/evaluating-enterprise-ai-systems.git
+cd evaluating-enterprise-ai-systems/follow-along-exercises
 ./setup.sh                      # Windows: powershell -ExecutionPolicy Bypass -File setup.ps1
 source .venv/bin/activate       # Windows: .venv\Scripts\Activate.ps1
 jupyter lab exercises/
